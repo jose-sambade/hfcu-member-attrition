@@ -21,7 +21,7 @@ See [`PROJECT_CHARTER.md`](./PROJECT_CHARTER.md) for the full scope, including:
 
 This repo follows the HFCU portfolio convention:
 ```
-hfcu-fraud-detection/
+hfcu-member-attrition/
 ├── README.md             ← this file
 ├── PROJECT_CHARTER.md    ← scope, methodology, schedule
 ├── problem-framing/      ← business case (CAP Domains I & II)
