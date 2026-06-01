@@ -1,0 +1,67 @@
+# ===========================================================
+# .gitignore for HFCU project repos
+# ===========================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Data files (large, regenerable, or sensitive) ---
+# Default rule: ignore everything inside data/raw/ and data/processed/,
+# but keep the READMEs so the folder structure stays visible on GitHub.
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+
+# --- Model artifacts ---
+# Allow model documentation; ignore binary model files.
+models/*.pkl
+models/*.joblib
+models/*.bin
+models/*.onnx
+models/*.h5
+models/mlruns/
+
+# --- MLflow local tracking artifacts ---
+mlruns/
+mlartifacts/
+
+# --- Cloud and credentials ---
+# Anything cloud-credential-shaped should never land in a public repo.
+*.pem
+*.key
+.aws/
+.azure/
+credentials.json
+service-account*.json
+
+# --- IDE and OS noise ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+*.bak
